@@ -217,3 +217,4 @@ app.listen(PORT, '0.0.0.0', () => {
 });
 
     
+// PostgreSQL connection pool configured
