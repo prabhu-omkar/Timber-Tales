@@ -226,3 +226,5 @@ app.listen(PORT, '0.0.0.0', () => {
 // Product inventory management CRUD endpoints created
 
 // Order checkout and status tracking endpoints implemented
+
+// Customer order history retrieval routes active
