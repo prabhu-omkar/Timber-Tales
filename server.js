@@ -222,3 +222,5 @@ app.listen(PORT, '0.0.0.0', () => {
 // User authentication & bcrypt registration routes ready
 
 // JWT authorization and role verification middleware active
+
+// Product inventory management CRUD endpoints created
