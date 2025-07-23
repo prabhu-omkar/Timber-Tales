@@ -224,3 +224,5 @@ app.listen(PORT, '0.0.0.0', () => {
 // JWT authorization and role verification middleware active
 
 // Product inventory management CRUD endpoints created
+
+// Order checkout and status tracking endpoints implemented
