@@ -605,3 +605,4 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 });
       
+// Auth session state handling and token storage
