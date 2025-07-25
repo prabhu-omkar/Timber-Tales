@@ -606,3 +606,5 @@ document.addEventListener("DOMContentLoaded", () => {
 });
       
 // Auth session state handling and token storage
+
+// Persistent cart storage and subtotal calculations
