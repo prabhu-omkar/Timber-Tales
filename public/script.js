@@ -608,3 +608,5 @@ document.addEventListener("DOMContentLoaded", () => {
 // Auth session state handling and token storage
 
 // Persistent cart storage and subtotal calculations
+
+// Checkout form validation and order submission pipeline
