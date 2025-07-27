@@ -136,3 +136,4 @@ document.addEventListener("DOMContentLoaded", () => {
     loadInventory();
 });
    
+// Order fulfillment tracking and status update hooks
