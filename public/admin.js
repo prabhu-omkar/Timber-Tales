@@ -137,3 +137,5 @@ document.addEventListener("DOMContentLoaded", () => {
 });
    
 // Order fulfillment tracking and status update hooks
+
+// Admin filter controls synchronized

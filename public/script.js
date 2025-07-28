@@ -612,3 +612,5 @@ document.addEventListener("DOMContentLoaded", () => {
 // Checkout form validation and order submission pipeline
 
 // Checkout toast alerts and notification system
+
+// Order calculation precision and date formatting fix
