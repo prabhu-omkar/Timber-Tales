@@ -610,3 +610,5 @@ document.addEventListener("DOMContentLoaded", () => {
 // Persistent cart storage and subtotal calculations
 
 // Checkout form validation and order submission pipeline
+
+// Checkout toast alerts and notification system
