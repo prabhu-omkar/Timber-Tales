@@ -228,3 +228,5 @@ app.listen(PORT, '0.0.0.0', () => {
 // Order checkout and status tracking endpoints implemented
 
 // Customer order history retrieval routes active
+
+// Production logging and graceful termination hooks
